@@ -1,3 +1,4 @@
-# Study Lamp  
-## Embedded Systems course final project  
-Members: Iván Prieto, Hugo Sánchez, Israel Molero, Carlos Serrano
+# Entrega proyecto SE 
+Entrega software de lámpara inteligente para PIC16.
+### Miembros
+Iván Prieto, Hugo Sánchez, Israel Molero, Carlos Serrano.
